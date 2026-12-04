@@ -1,0 +1,23 @@
+# Compiler artifacts & cache
+out/
+cache/
+broadcast/
+
+# Dependencies (jika menggunakan submodule atau remappings)
+lib/
+node_modules/
+
+# Environment variables & sensitive keys
+.env
+.env.*
+!.env.example
+
+# Coverage & profiling
+lcov.info
+*.prof
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
